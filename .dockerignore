@@ -1,0 +1,9 @@
+.git
+.agents
+.codex
+bin
+tmp
+personal
+data/raw
+data/cache
+frontend/development/node_modules

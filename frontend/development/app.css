@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@source "../../internal/ui/**/*.templ";
+@source "./**/*.ts";
+
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+    name: "ahadi";
+    default: true;
+    prefersdark: false;
+    color-scheme: "light";
+    --color-base-100: #ffffff;
+    --color-base-200: #f4f7f5;
+    --color-base-300: #dbe5df;
+    --color-base-content: #17211b;
+    --color-primary: #176b53;
+    --color-primary-content: #ffffff;
+    --color-secondary: #2f5f9f;
+    --color-secondary-content: #ffffff;
+    --color-accent: #a15c16;
+    --color-accent-content: #ffffff;
+    --color-neutral: #26352d;
+    --color-neutral-content: #f7faf8;
+    --color-info: #2563a9;
+    --color-info-content: #ffffff;
+    --color-success: #1f7a4d;
+    --color-success-content: #ffffff;
+    --color-warning: #bd7a16;
+    --color-warning-content: #1f1605;
+    --color-error: #b42318;
+    --color-error-content: #ffffff;
+    --radius-selector: 0.5rem;
+    --radius-field: 0.5rem;
+    --radius-box: 0.5rem;
+    --size-selector: 0.25rem;
+    --size-field: 0.25rem;
+    --border: 1px;
+    --depth: 1;
+    --noise: 0;
+}
+
+@layer base {
+    html {
+        scrollbar-gutter: stable;
+    }
+
+    body {
+        min-width: 320px;
+    }
+
+    button,
+    select,
+    input {
+        letter-spacing: 0;
+    }
+}
+
+@layer components {
+    .chart-box {
+        width: 100%;
+        height: clamp(22rem, 42vh, 32rem);
+        min-height: 22rem;
+    }
+
+    .chart-box-sm {
+        height: clamp(14rem, 27vh, 20rem);
+        min-height: 14rem;
+    }
+
+    .chart-box-xs {
+        height: clamp(10rem, 18vh, 14rem);
+        min-height: 10rem;
+    }
+
+    .map-box {
+        width: 100%;
+        height: clamp(24rem, 50vh, 38rem);
+        min-height: 24rem;
+    }
+}

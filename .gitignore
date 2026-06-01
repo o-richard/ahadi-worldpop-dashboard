@@ -1,0 +1,17 @@
+personal
+fly.toml
+
+# Local data cache and generated pipeline outputs.
+data/raw/
+data/cache/
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/dashboard.json
+!data/processed/maps/
+data/processed/maps/*
+!data/processed/maps/.gitkeep
+
+# Local build/runtime outputs.
+bin/
+tmp/
+node_modules/
