@@ -5,7 +5,7 @@ go 1.26.3
 require (
 	github.com/a-h/templ v0.3.1020
 	github.com/joho/godotenv v1.5.1
-	github.com/labstack/echo/v5 v5.1.1
+	github.com/labstack/echo/v5 v5.2.0
 )
 
 require (
